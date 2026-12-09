@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sharek": {
+      "type": "streamableHttp",
+      "url": "https://dash.sharek.app/mcp-oauth-dynamic",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

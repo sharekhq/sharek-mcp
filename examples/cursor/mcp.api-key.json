@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sharek": {
+      "url": "https://dash.sharek.app/mcp",
+      "headers": {
+        "Authorization": "Bearer your-api-key"
+      }
+    }
+  }
+}

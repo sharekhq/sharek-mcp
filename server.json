@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.sharek/sharek",
+  "title": "Sharek",
+  "description": "Lets Claude Code and other AI agents schedule and publish social media posts through Sharek.",
+  "version": "1.0.1",
+  "websiteUrl": "https://sharek.app",
+  "repository": {
+    "url": "https://github.com/sharekhq/sharek-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://sharek.app/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://dash.sharek.app/mcp-oauth-dynamic" }
+  ]
+}

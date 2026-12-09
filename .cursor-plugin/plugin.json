@@ -1,0 +1,26 @@
+{
+  "name": "sharek",
+  "displayName": "Sharek",
+  "version": "1.0.1",
+  "description": "Lets Claude Code and other AI agents schedule and publish social media posts to your channels through Sharek.",
+  "author": {
+    "name": "Sharek",
+    "email": "support@sharek.app",
+    "url": "https://sharek.app"
+  },
+  "homepage": "https://sharek.app",
+  "repository": "https://github.com/sharekhq/sharek-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "social-media",
+    "social-media-scheduler",
+    "ai-agents",
+    "claude",
+    "chatgpt"
+  ],
+  "mcpServers": "./.mcp.json"
+}

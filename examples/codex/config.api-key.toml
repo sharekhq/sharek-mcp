@@ -1,0 +1,5 @@
+# ~/.codex/config.toml
+
+[mcp_servers.sharek]
+url = "https://dash.sharek.app/mcp"
+http_headers = { "Authorization" = "Bearer your-api-key" }
