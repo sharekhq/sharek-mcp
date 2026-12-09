@@ -251,6 +251,22 @@ API key:
 
 Devin Desktop's own files are `.devin/mcp_config.json` in a project and `~/.config/devin/mcp_config.json` for all your projects. There a server takes `url` with `"transport": "http"`, plus `headers` for a key. If Sharek shows **Needs authentication**, click **Authenticate**.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sharek&config=%7B%22url%22%3A%22https%3A%2F%2Fdash.sharek.app%2Fmcp-oauth-dynamic%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Or add it to `~/.kiro/settings/mcp.json` yourself:
+
+```json
+{
+  "mcpServers": {
+    "sharek": {
+      "url": "https://dash.sharek.app/mcp-oauth-dynamic"
+    }
+  }
+}
+```
+
 ### Codex
 
 Sign in with Sharek: add this to `~/.codex/config.toml`, then run `codex mcp login sharek`.
