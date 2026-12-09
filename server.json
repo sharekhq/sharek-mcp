@@ -10,9 +10,25 @@
     "source": "github"
   },
   "icons": [
-    { "src": "https://sharek.app/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://sharek.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/sharekhq/sharek-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://dash.sharek.app/mcp-oauth-dynamic" }
+    {
+      "type": "streamable-http",
+      "url": "https://dash.sharek.app/mcp-oauth-dynamic"
+    }
   ]
 }
