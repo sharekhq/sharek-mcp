@@ -255,7 +255,9 @@ Devin Desktop's own files are `.devin/mcp_config.json` in a project and `~/.conf
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sharek&config=%7B%22url%22%3A%22https%3A%2F%2Fdash.sharek.app%2Fmcp-oauth-dynamic%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
-Or add it to `~/.kiro/settings/mcp.json` yourself:
+Or add it to `~/.kiro/settings/mcp.json` yourself.
+
+Sign in with Sharek:
 
 ```json
 {
@@ -266,6 +268,25 @@ Or add it to `~/.kiro/settings/mcp.json` yourself:
   }
 }
 ```
+
+Kiro opens your browser the first time it connects. Sign in to Sharek and press **Authorize**.
+
+API key:
+
+```json
+{
+  "mcpServers": {
+    "sharek": {
+      "url": "https://dash.sharek.app/mcp",
+      "headers": {
+        "Authorization": "Bearer your-api-key"
+      }
+    }
+  }
+}
+```
+
+To keep the key out of the file, write `"Bearer ${SHAREK_API_KEY}"` instead and set that environment variable. Kiro reads it only once you approve it under **Mcp Approved Env Vars** in its settings.
 
 ### Codex
 
