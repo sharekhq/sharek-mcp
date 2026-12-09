@@ -1,0 +1,10 @@
+{
+  "name": "sharek",
+  "version": "1.0.1",
+  "description": "Lets Claude Code and other AI agents schedule and publish social media posts to your channels through Sharek.",
+  "mcpServers": {
+    "sharek": {
+      "httpUrl": "https://dash.sharek.app/mcp-oauth-dynamic"
+    }
+  }
+}

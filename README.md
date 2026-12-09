@@ -187,7 +187,22 @@ API key:
 
 ### VS Code (GitHub Copilot)
 
-Use an API key. Add this to `.vscode/mcp.json` in your project root, with your key in place of `your-api-key`:
+Add to `.vscode/mcp.json` in your project root.
+
+Sign in with Sharek:
+
+```json
+{
+  "servers": {
+    "sharek": {
+      "type": "http",
+      "url": "https://dash.sharek.app/mcp-oauth-dynamic"
+    }
+  }
+}
+```
+
+API key:
 
 ```json
 {
@@ -202,8 +217,6 @@ Use an API key. Add this to `.vscode/mcp.json` in your project root, with your k
   }
 }
 ```
-
-Sign in with Sharek doesn't work in VS Code today. When VS Code signs in, it asks to return through `vscode.dev`, an address Sharek doesn't accept.
 
 ### Windsurf (Devin Desktop)
 
@@ -321,11 +334,21 @@ API key: add to your Amp `settings.json`.
 }
 ```
 
+### Gemini CLI
+
+Install Sharek as a Gemini CLI extension:
+
+```bash
+gemini extensions install https://github.com/sharekhq/sharek-mcp
+```
+
+The extension uses the sign-in address. Gemini CLI opens your browser to sign in the first time it connects. If no browser opens, run `/mcp auth sharek` in Gemini CLI.
+
 ### Other clients
 
 Any client that supports remote MCP servers over Streamable HTTP can connect:
 
-1. If it can sign in with OAuth, give it `https://dash.sharek.app/mcp-oauth-dynamic`. Sharek supports dynamic client registration, so there is no client ID to enter. Sign-in works for clients that return to your own computer after you press **Authorize**, which covers most desktop apps and command line tools. A client that returns through its own website is refused unless Sharek accepts that website, as it does for Claude and ChatGPT.
+1. If it can sign in with OAuth, give it `https://dash.sharek.app/mcp-oauth-dynamic`. Sharek supports dynamic client registration, so there is no client ID to enter. Sign-in works for clients that return to your own computer after you press **Authorize**, which covers most desktop apps and command line tools. A client that returns through its own website is refused unless Sharek accepts that website, as it does for Claude, ChatGPT and VS Code.
 2. If it can't, give it `https://dash.sharek.app/mcp` with the header `Authorization: Bearer your-api-key`.
 3. If it takes only a URL, use `https://dash.sharek.app/mcp/your-api-key`.
 

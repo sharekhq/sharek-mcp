@@ -18,10 +18,10 @@
       ]
     },
     {
-      "src": "https://raw.githubusercontent.com/sharekhq/sharek-mcp/main/assets/logo.png",
+      "src": "https://sharek.app/favicon-192.png",
       "mimeType": "image/png",
       "sizes": [
-        "400x400"
+        "192x192"
       ]
     }
   ],

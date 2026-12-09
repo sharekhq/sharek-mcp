@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "sharek": {
+      "type": "http",
+      "url": "https://dash.sharek.app/mcp-oauth-dynamic"
+    }
+  }
+}
