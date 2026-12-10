@@ -1,8 +1,26 @@
 # Sharek
 
-Sharek is a social media scheduler for creators, marketers and businesses. This plugin connects Claude to your Sharek account and adds five workflows, so you can plan, write and schedule posts for your channels in a conversation.
+Sharek is a social media scheduler for creators, marketers and businesses. Connect your Sharek account to plan, write and schedule posts from Claude for the channels connected in Sharek, such as Instagram, X, LinkedIn and TikTok.
+
+With Sharek in Claude you can:
+
+- See your connected channels
+- Check each platform's posting rules, such as length limits and required media
+- Write a post and schedule it, save it as a draft, or publish it now
+- Add media from a link or from your device, and reuse files from your media library
+- See your scheduled posts and delete the ones you no longer need
+- Plan a week or a month of posts
+- Turn an article, a transcript or notes into posts for each channel
+- Promote a product, a launch or a sale
+- Announce news or an event, with reminders
+
+Supported platforms include X, LinkedIn, LinkedIn Pages, Instagram, Facebook, Threads, TikTok, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon (mastodon.social), Telegram, Discord, Slack, Reddit, Tumblr, Twitch, Kick, Lemmy, Nostr, MeWe, Moltbook, Whop, Dribbble, Medium, Dev.to, Hashnode, WordPress and Listmonk.
+
+Claude only reaches the channels and posts in your own Sharek account. Connect new channels and manage your account settings in the Sharek web app.
 
 ## What you can ask
+
+This plugin connects Claude to your Sharek account and adds five workflows:
 
 - **Get started:** "I just installed Sharek. How do I get started?"
 - **Plan a content calendar:** "Plan next week's posts for my channels and save them as drafts."
