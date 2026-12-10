@@ -14,7 +14,7 @@ Rules for this workflow:
 - Write posts in the language the user asks for, and otherwise in the language of the conversation.
 - After saving posts, list what was saved: channel, date and status, with each post's preview link.
 - When the user names a brand or a client, work only with that brand's channels: find it with list_brands, then call list_channels for that brand.
-- If no channel is connected, say so and explain that channels are connected in the Sharek web app at https://dash.sharek.app.
+- If no channel is connected, say so and explain that channels are connected in the Sharek web app.
 
 ## Workflow
 
