@@ -1,0 +1,12 @@
+{
+  "name": "sharek",
+  "displayName": "Sharek",
+  "version": "1.0.0",
+  "description": "Plan, write and schedule social media posts for your channels through your Sharek account, with workflows for content calendars, repurposing, promotions and announcements.",
+  "author": { "name": "Sharek", "email": "support@sharek.app", "url": "https://sharek.app" },
+  "homepage": "https://sharek.app",
+  "repository": "https://github.com/sharekhq/sharek-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://sharek.app/privacy-policy",
+  "keywords": ["social media", "scheduling", "instagram", "x", "linkedin", "tiktok", "facebook", "threads", "youtube", "pinterest", "twitter", "bluesky", "telegram", "google business profile", "social media scheduler", "schedule posts", "content calendar", "social media management", "post planner", "marketing", "small business", "ecommerce", "creators", "repurpose content"]
+}
